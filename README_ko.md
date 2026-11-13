@@ -6,7 +6,7 @@
 
 **이 저장소에 대하여:** 이곳은 다운로드 전용 사이트입니다. 바로 설치할 수 있는 앱과 다운로드 안내 페이지만 있으며,
 소스 코드는 없습니다. 소스는 비공개로 보관하며, 새 버전은 관리자만 이곳에 올립니다. 문제나 제안은
-[이슈](https://github.com/chulkeesung/genealogy-tools/issues)로 남겨 주세요.
+[이슈](https://github.com/chulkeesung/gentools-bin/issues)로 남겨 주세요.
 
 ## 족보읽기 Reading Jokbo
 
@@ -33,7 +33,9 @@
 <!-- downloads:start -->
 | | Windows | Android | iPhone | 컴퓨터 (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.0</sub> | 준비 중 | [.apk 다운로드](https://github.com/chulkeesung/genealogy-tools/raw/main/bin/reading-jokbo-1.0.0-android.apk) | 준비 중 | [.jar 다운로드](https://github.com/chulkeesung/genealogy-tools/raw/main/bin/reading-jokbo-1.0.0-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.28</sub> | 준비 중 | [.apk 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.28-android.apk) | 준비 중 | [.jar 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.28-desktop.jar) |
+
+이전 버전: [족보읽기 Reading Jokbo 1.0.27 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.27-android.apk) · [족보읽기 Reading Jokbo 1.0.27 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.27-desktop.jar)
 <!-- downloads:end -->
 
 [`bin`](bin/) 폴더에는 현재 버전과 바로 이전 버전이 보관됩니다. Windows 설치 파일(`.exe`)과 iPhone용은 아직 없습니다.
@@ -56,7 +58,7 @@
 
 ### 설치 (약 2분)
 
-1. **휴대폰에서** Chrome으로 **github.com/chulkeesung/genealogy-tools** 를 엽니다 (또는 받은 링크를 엽니다).
+1. **휴대폰에서** Chrome으로 **github.com/chulkeesung/gentools-bin** 를 엽니다 (또는 받은 링크를 엽니다).
 2. **다운로드** 표에서 **.apk 다운로드** 를 누릅니다. 바로 다운로드가 시작됩니다. Chrome이 파일을 다운로드할지
    묻거나 위험할 수 있다고 경고하면 **다운로드** (Download) 또는 **무시하고 다운로드** (Download anyway)를 누릅니다.
    - 파일 이름 대신 GitHub의 파일 페이지가 열렸다면 (파일이 커서 보여 줄 수 없다고 나옵니다) **View raw** 를 누릅니다.
@@ -75,8 +77,9 @@
 ### 사용
 
 아래쪽 메뉴에 **Hanja→Hangul**, **Hangul→Roman**, **CJK-Year-Calculator** (처음 열리는 화면), **Korean-Chess**,
-**About** 이 있습니다. 계산기의 **Help** 버튼은 각 칸의 사용법을 한국어, 중국어, 일본어로 설명합니다. 모든 기능이
-인터넷 없이 작동하며, 고른 언어와 장기 기록은 휴대폰에 남습니다.
+**About** 이 있습니다. 계산기에서 **Region** (한국, 중국, 일본)을 고른 뒤 왕조, 왕, 재위 연도를 목록에서 고르거나
+직접 입력합니다. 간지는 저절로 채워지며, 다른 간지를 고를 수도 있습니다 (재위 연도와 맞지 않으면 경고가 나옵니다).
+모든 기능이 인터넷 없이 작동하며, 고른 지역과 장기 기록은 휴대폰에 남습니다. **About** 에 앱 버전이 나옵니다.
 
 ### 새 버전으로 업데이트
 
@@ -139,7 +142,7 @@ Mac `shasum -a 256 reading-jokbo-<버전>-desktop.jar`; Windows PowerShell
 | Mac (터미널) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.0-desktop.jar web` | `java -jar reading-jokbo-1.0.0-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.28-desktop.jar web` | `java -jar reading-jokbo-1.0.28-desktop.jar web` |
 
 도움말: `java -jar reading` 까지 입력하고 **Tab** 키를 누르면 파일 이름이 자동으로 완성됩니다. `.jar` 파일을 더블클릭하지
 마세요: `web` 없이 실행되면 터미널에서 글자가 입력되기를 아무 표시 없이 기다리기만 합니다.
@@ -147,7 +150,7 @@ Mac `shasum -a 256 reading-jokbo-<버전>-desktop.jar`; Windows PowerShell
 다음과 같이 나오면 실행 중입니다:
 
 ```
-GenealogyTool web app running. Open:
+GenealogyTool web app running (v<버전>). Open:
   on this Mac:  http://localhost:8080/
   ...
 Press Ctrl+C to stop.
@@ -160,7 +163,8 @@ Press Ctrl+C to stop.
 
 웹 브라우저에서 **http://localhost:8080/** 으로 갑니다. 아래쪽 메뉴에 **Hanja→Hangul**, **Hangul→Roman**,
 **Name-Search**, **CJK-Year-Calculator**, **Korean-Chess** 가 있습니다. Name-Search 화면에 FamilySearch 로그인을
-연결하는 방법이 나옵니다.
+연결하는 방법이 나옵니다. 계산기는 휴대폰과 같이 작동하며 ([사용](#사용) 참고),
+버전은 페이지 맨 아래에 나옵니다.
 
 같은 Wi-Fi에 있는 휴대폰이나 태블릿에서도 쓸 수 있습니다: 실행할 때 나온 다른 `http://…:8080/` 주소를 엽니다.
 
@@ -187,7 +191,7 @@ Press Ctrl+C to stop.
 
 ## 문제 신고
 
-[이슈](https://github.com/chulkeesung/genealogy-tools/issues)를 열고 앱 버전, 사용 기기와 그 시스템 버전,
+[이슈](https://github.com/chulkeesung/gentools-bin/issues)를 열고 앱 버전, 사용 기기와 그 시스템 버전,
 입력한 내용과 기대한 결과, 실제 결과를 적어 주세요.
 
 ## 라이선스

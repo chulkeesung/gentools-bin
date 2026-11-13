@@ -6,7 +6,7 @@ Free tools for genealogists working with East Asian records.
 
 **About this repository:** it is a download site only. It holds the ready-to-install apps and the pages for
 downloading them - no source code. The source is kept privately, and new versions are added here only by the
-maintainer. Problems and suggestions are welcome as [issues](https://github.com/chulkeesung/genealogy-tools/issues).
+maintainer. Problems and suggestions are welcome as [issues](https://github.com/chulkeesung/gentools-bin/issues).
 
 ## 족보읽기 Reading Jokbo
 
@@ -33,7 +33,9 @@ Tap or click a download link - the download starts right away.
 <!-- downloads:start -->
 | | Windows | Android | iPhone | Computer (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.0</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/genealogy-tools/raw/main/bin/reading-jokbo-1.0.0-android.apk) | Coming soon | [Download .jar](https://github.com/chulkeesung/genealogy-tools/raw/main/bin/reading-jokbo-1.0.0-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.28</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.28-android.apk) | Coming soon | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.28-desktop.jar) |
+
+Previous versions: [족보읽기 Reading Jokbo 1.0.27 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.27-android.apk) · [족보읽기 Reading Jokbo 1.0.27 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.27-desktop.jar)
 <!-- downloads:end -->
 
 The [`bin`](bin/) folder keeps the current version and the one before it. A Windows installer (`.exe`) and an iPhone
@@ -54,7 +56,7 @@ same digits in capitals) and compare the result with the matching line.
 
 ### Install (about 2 minutes)
 
-1. **On the phone**, open **github.com/chulkeesung/genealogy-tools** in Chrome (or the link you were sent).
+1. **On the phone**, open **github.com/chulkeesung/gentools-bin** in Chrome (or the link you were sent).
 2. In the **Download** table, tap **Download .apk**. The download starts right away. If Chrome asks whether to
    download the file or warns that it might be harmful, tap **Download** / **Download anyway**.
    - If you landed on the file's own GitHub page instead (it says the file is too big to show), tap **View raw**.
@@ -71,8 +73,10 @@ You can turn **Allow from this source** off again afterwards; it is only needed 
 ### Use
 
 The menu bar at the bottom has **Hanja→Hangul**, **Hangul→Roman**, **CJK-Year-Calculator** (opens first),
-**Korean-Chess** and **About**. The calculator's **Help** button explains its fields in Korean, Chinese and
-Japanese. Everything works without the internet; the chosen language and the game history stay on the phone.
+**Korean-Chess** and **About**. In the calculator, pick a **Region** (Korea, China or Japan), then choose the
+dynasty, king and reign year from lists, or type them. The sixty-year-cycle name fills in by itself; you can pick
+your own, and a warning shows when it doesn't match the reign year. Everything works without the internet; the
+chosen region and the game history stay on the phone. **About** shows the app's version.
 
 ### Update to a newer version
 
@@ -134,7 +138,7 @@ In a terminal window, go to the folder and start it **with the word `web`** (use
 | Mac (Terminal) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.0-desktop.jar web` | `java -jar reading-jokbo-1.0.0-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.28-desktop.jar web` | `java -jar reading-jokbo-1.0.28-desktop.jar web` |
 
 Tip: type `java -jar reading` and press **Tab** to complete the file name. Don't double-click the `.jar`: without
 `web` it waits silently for text typed in a terminal.
@@ -142,7 +146,7 @@ Tip: type `java -jar reading` and press **Tab** to complete the file name. Don't
 It is running when it prints:
 
 ```
-GenealogyTool web app running. Open:
+GenealogyTool web app running (v<version>). Open:
   on this Mac:  http://localhost:8080/
   ...
 Press Ctrl+C to stop.
@@ -155,7 +159,8 @@ window, choose **Allow** (on Windows: Private networks). It is only needed for p
 
 In your web browser, go to **http://localhost:8080/**. The menu bar at the bottom has **Hanja→Hangul**,
 **Hangul→Roman**, **Name-Search**, **CJK-Year-Calculator** and **Korean-Chess**. Name-Search explains on its
-screen how to connect your FamilySearch sign-in.
+screen how to connect your FamilySearch sign-in. The calculator works as on the phone (see [Use](#use)), and
+the version shows at the bottom of the page.
 
 A phone or tablet on the same Wi-Fi can use it too: open the other `http://…:8080/` address it printed.
 
@@ -180,7 +185,7 @@ keeps it to this computer only.
 
 ## Reporting problems
 
-Open an [issue](https://github.com/chulkeesung/genealogy-tools/issues) and include the app's version, your device and
+Open an [issue](https://github.com/chulkeesung/gentools-bin/issues) and include the app's version, your device and
 its system version, and what you entered, expected and got.
 
 ## License
