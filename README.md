@@ -33,9 +33,9 @@ Tap or click a download link - the download starts right away.
 <!-- downloads:start -->
 | | Windows | Android | iPhone | Computer (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.30</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.30-android.apk) | Coming soon | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.30-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.31</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.31-android.apk) | Coming soon | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.31-desktop.jar) |
 
-Previous versions: [족보읽기 Reading Jokbo 1.0.29 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.29-android.apk) · [족보읽기 Reading Jokbo 1.0.29 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.29-desktop.jar)
+Previous versions: [족보읽기 Reading Jokbo 1.0.30 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.30-android.apk) · [족보읽기 Reading Jokbo 1.0.30 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.30-desktop.jar)
 <!-- downloads:end -->
 
 The [`bin`](bin/) folder keeps the current version and the one before it. A Windows installer (`.exe`) and an iPhone
@@ -139,7 +139,7 @@ In a terminal window, go to the folder and start it **with the word `web`** (use
 | Mac (Terminal) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.30-desktop.jar web` | `java -jar reading-jokbo-1.0.30-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.31-desktop.jar web` | `java -jar reading-jokbo-1.0.31-desktop.jar web` |
 
 Tip: type `java -jar reading` and press **Tab** to complete the file name. Don't double-click the `.jar`: without
 `web` it waits silently for text typed in a terminal.
