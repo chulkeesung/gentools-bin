@@ -33,9 +33,9 @@
 <!-- downloads:start -->
 | | Windows | Android | iPhone | 컴퓨터 (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.29</sub> | 준비 중 | [.apk 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.29-android.apk) | 준비 중 | [.jar 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.29-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.30</sub> | 준비 중 | [.apk 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.30-android.apk) | 준비 중 | [.jar 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.30-desktop.jar) |
 
-이전 버전: [족보읽기 Reading Jokbo 1.0.28 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.28-android.apk) · [족보읽기 Reading Jokbo 1.0.28 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.28-desktop.jar)
+이전 버전: [족보읽기 Reading Jokbo 1.0.29 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.29-android.apk) · [족보읽기 Reading Jokbo 1.0.29 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.29-desktop.jar)
 <!-- downloads:end -->
 
 [`bin`](bin/) 폴더에는 현재 버전과 바로 이전 버전이 보관됩니다. Windows 설치 파일(`.exe`)과 iPhone용은 아직 없습니다.
@@ -143,7 +143,7 @@ Mac `shasum -a 256 reading-jokbo-<버전>-desktop.jar`; Windows PowerShell
 | Mac (터미널) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.29-desktop.jar web` | `java -jar reading-jokbo-1.0.29-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.30-desktop.jar web` | `java -jar reading-jokbo-1.0.30-desktop.jar web` |
 
 도움말: `java -jar reading` 까지 입력하고 **Tab** 키를 누르면 파일 이름이 자동으로 완성됩니다. `.jar` 파일을 더블클릭하지
 마세요: `web` 없이 실행되면 터미널에서 글자가 입력되기를 아무 표시 없이 기다리기만 합니다.
