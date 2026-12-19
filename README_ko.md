@@ -33,9 +33,9 @@
 <!-- downloads:start -->
 | | Windows | Android | iPhone | 컴퓨터 (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.38</sub> | 준비 중 | [.apk 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.38-android.apk) | 준비 중 | [.jar 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.38-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.39</sub> | 준비 중 | [.apk 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.39-android.apk) | 준비 중 | [.jar 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.39-desktop.jar) |
 
-이전 버전: [족보읽기 Reading Jokbo 1.0.37 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.37-android.apk) · [족보읽기 Reading Jokbo 1.0.37 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.37-desktop.jar)
+이전 버전: [족보읽기 Reading Jokbo 1.0.38 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.38-android.apk) · [족보읽기 Reading Jokbo 1.0.38 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.38-desktop.jar)
 <!-- downloads:end -->
 
 [`bin`](bin/) 폴더에는 현재 버전과 바로 이전 버전이 보관됩니다. Windows 설치 파일(`.exe`)과 iPhone용은 아직 없습니다.
@@ -77,7 +77,8 @@
 ### 사용
 
 아래쪽 메뉴에 **Hanja→Hangul**, **Hangul→Roman**, **CJK-Year-Calculator** (처음 열리는 화면), **Korean-Chess**,
-**About** 이 있습니다. 계산기에서 **Region** (한국, 중국, 일본)을 고른 뒤 왕조, 왕 또는 연호, 재위 연도를 목록에서 고르거나
+**About** 이 있고, 맨 끝의 **EN ▾** 에서 화면 언어를 고릅니다 (한국어를 고르면 메뉴 이름도 한국어로 나오며, 앱이 기억합니다).
+계산기에서 **Region** (한국, 중국, 일본)을 고른 뒤 왕조, 왕 또는 연호, 재위 연도를 목록에서 고르거나
 직접 입력합니다. 간지는 저절로 채워지며, 다른 간지를 고를 수도 있습니다 (재위 연도와 맞지 않으면 경고가 나옵니다).
 대한제국의 연호 (건양, 광무, 융희)는 목록에 해당 왕이 나오고, 변환하면 왕의 재위 연도도 알려 줍니다 (광무 3년 = 고종 36년).
 모든 기능이 인터넷 없이 작동하며, 고른 지역과 장기 기록은 휴대폰에 남습니다. **About** 에 앱 버전이 나옵니다.
@@ -143,7 +144,7 @@ Mac `shasum -a 256 reading-jokbo-<버전>-desktop.jar`; Windows PowerShell
 | Mac (터미널) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.38-desktop.jar web` | `java -jar reading-jokbo-1.0.38-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.39-desktop.jar web` | `java -jar reading-jokbo-1.0.39-desktop.jar web` |
 
 도움말: `java -jar reading` 까지 입력하고 **Tab** 키를 누르면 파일 이름이 자동으로 완성됩니다. `.jar` 파일을 더블클릭하지
 마세요: `web` 없이 실행되면 터미널에서 글자가 입력되기를 아무 표시 없이 기다리기만 합니다.
@@ -163,7 +164,7 @@ Press Ctrl+C to stop.
 ### 4. 열기
 
 웹 브라우저에서 **http://localhost:8080/** 으로 갑니다. 아래쪽 메뉴에 **Hanja→Hangul**, **Hangul→Roman**,
-**Name-Search**, **CJK-Year-Calculator**, **Korean-Chess** 가 있습니다. Name-Search 화면에 FamilySearch 로그인을
+**Name-Search**, **CJK-Year-Calculator**, **Korean-Chess** 와 화면 언어 (**EN ▾**)가 있습니다. Name-Search 화면에 FamilySearch 로그인을
 연결하는 방법이 나옵니다. 계산기는 휴대폰과 같이 작동하며 ([사용](#사용) 참고),
 버전은 페이지 맨 아래에 나옵니다.
 

@@ -33,9 +33,9 @@ Tap or click a download link - the download starts right away.
 <!-- downloads:start -->
 | | Windows | Android | iPhone | Computer (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.38</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.38-android.apk) | Coming soon | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.38-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.39</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.39-android.apk) | Coming soon | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.39-desktop.jar) |
 
-Previous versions: [족보읽기 Reading Jokbo 1.0.37 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.37-android.apk) · [족보읽기 Reading Jokbo 1.0.37 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.37-desktop.jar)
+Previous versions: [족보읽기 Reading Jokbo 1.0.38 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.38-android.apk) · [족보읽기 Reading Jokbo 1.0.38 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.38-desktop.jar)
 <!-- downloads:end -->
 
 The [`bin`](bin/) folder keeps the current version and the one before it. A Windows installer (`.exe`) and an iPhone
@@ -73,7 +73,8 @@ You can turn **Allow from this source** off again afterwards; it is only needed 
 ### Use
 
 The menu bar at the bottom has **Hanja→Hangul**, **Hangul→Roman**, **CJK-Year-Calculator** (opens first),
-**Korean-Chess** and **About**. In the calculator, pick a **Region** (Korea, China or Japan), then choose the
+**Korean-Chess** and **About**, then the language (**EN ▾**): choose English or 한국어 for every screen; the app
+remembers it. In the calculator, pick a **Region** (Korea, China or Japan), then choose the
 dynasty, king or era, and reign year from lists, or type them. The sixty-year-cycle name fills in by itself; you can pick
 your own, and a warning shows when it doesn't match the reign year. For the Korean Empire's eras (건양, 광무, 융희)
 the list names their king, and Convert adds the year in his count (광무 3년 = 고종 36년). Everything works without the internet; the
@@ -139,7 +140,7 @@ In a terminal window, go to the folder and start it **with the word `web`** (use
 | Mac (Terminal) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.38-desktop.jar web` | `java -jar reading-jokbo-1.0.38-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.39-desktop.jar web` | `java -jar reading-jokbo-1.0.39-desktop.jar web` |
 
 Tip: type `java -jar reading` and press **Tab** to complete the file name. Don't double-click the `.jar`: without
 `web` it waits silently for text typed in a terminal.
@@ -159,7 +160,7 @@ window, choose **Allow** (on Windows: Private networks). It is only needed for p
 ### 4. Open it
 
 In your web browser, go to **http://localhost:8080/**. The menu bar at the bottom has **Hanja→Hangul**,
-**Hangul→Roman**, **Name-Search**, **CJK-Year-Calculator** and **Korean-Chess**. Name-Search explains on its
+**Hangul→Roman**, **Name-Search**, **CJK-Year-Calculator** and **Korean-Chess**, then the language (**EN ▾**). Name-Search explains on its
 screen how to connect your FamilySearch sign-in. The calculator works as on the phone (see [Use](#use)), and
 the version shows at the bottom of the page.
 
