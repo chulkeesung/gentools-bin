@@ -33,9 +33,9 @@
 <!-- downloads:start -->
 | | Windows | Android | iPhone | 컴퓨터 (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.50</sub> | 준비 중 | [.apk 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.50-android.apk) | [Safari에서 열기](https://chulkeesung.github.io/gentools-run/) | [.jar 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.50-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.52</sub> | 준비 중 | [.apk 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.52-android.apk) | [Safari에서 열기](https://chulkeesung.github.io/gentools-run/) | [.jar 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.52-desktop.jar) |
 
-이전 버전: [족보읽기 Reading Jokbo 1.0.48 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.48-android.apk) · [족보읽기 Reading Jokbo 1.0.48 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.48-desktop.jar)
+이전 버전: [족보읽기 Reading Jokbo 1.0.50 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.50-android.apk) · [족보읽기 Reading Jokbo 1.0.50 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.50-desktop.jar)
 <!-- downloads:end -->
 
 [`bin`](bin/) 폴더에는 현재 버전과 바로 이전 버전이 보관됩니다. Windows 설치 파일(`.exe`)이 나오기 전까지
@@ -88,8 +88,11 @@ Windows에서는 `.jar` 를 쓰세요.
 - **Hanja→Hangul** 과 **Hangul→Roman:** 한 줄에 이름 하나씩 입력하고 **Names** (성씨를 바르게 읽고 표기:
   金 → 김 → Kim) 또는 **Running text** 를 고릅니다. 읽는 법이 둘 이상인 글자는 확인하도록 목록으로 나오며,
   **Auto-resolve ambiguous** 를 고르면 하나를 골라 줍니다. 읽을 수 없는 한자는 **✍ Write a Hanja by hand** 를 눌러
-  칸에 쓰고, 추천 글자(읽는 법과 함께 나옵니다) 가운데 맞는 것을 누르면 글에 들어갑니다.
+  칸에 쓰고, 추천 글자(읽는 법과 함께 나옵니다) 가운데 맞는 것을 누르면 글에 들어갑니다. 찾는 글자가 없으면
+  추천 글자 끝의 **More ›** (한국어 화면에서는 **더 보기 ›**)를 눌러 다음 글자들을 봅니다.
 - **Korean-Chess:** 컴퓨터나 다른 사람과 둡니다. 다른 메뉴를 쓰는 동안에도 판은 그대로 남습니다.
+  **Background** (한국어 화면에서는 **배경색**)로 화면 색을 바꿀 수 있습니다(예: 눈이 덜 피로한 더 어둡거나 따뜻한 색).
+  **Custom…** (한국어 화면에서는 **직접 고르기…**)로 원하는 색을 고를 수도 있습니다.
 
 모든 기능이 인터넷 없이 작동하며, 고른 지역과 장기 기록은 휴대폰에 남습니다.
 
@@ -177,7 +180,7 @@ java -version
 | Mac (터미널) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.50-desktop.jar web` | `java -jar reading-jokbo-1.0.50-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.52-desktop.jar web` | `java -jar reading-jokbo-1.0.52-desktop.jar web` |
 
 도움말: `java -jar reading` 까지 입력하고 **Tab** 키를 누르면 파일 이름이 자동으로 완성됩니다. `.jar` 파일을
 더블클릭하지 마세요: 눈에 보이는 일이 아무것도 일어나지 않습니다.

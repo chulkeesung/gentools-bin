@@ -33,9 +33,9 @@ Tap or click a download link - the download starts right away.
 <!-- downloads:start -->
 | | Windows | Android | iPhone | Computer (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.50</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.50-android.apk) | [Open in Safari](https://chulkeesung.github.io/gentools-run/) | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.50-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.52</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.52-android.apk) | [Open in Safari](https://chulkeesung.github.io/gentools-run/) | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.52-desktop.jar) |
 
-Previous versions: [족보읽기 Reading Jokbo 1.0.48 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.48-android.apk) · [족보읽기 Reading Jokbo 1.0.48 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.48-desktop.jar)
+Previous versions: [족보읽기 Reading Jokbo 1.0.50 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.50-android.apk) · [족보읽기 Reading Jokbo 1.0.50 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.50-desktop.jar)
 <!-- downloads:end -->
 
 The [`bin`](bin/) folder keeps the current version and the one before it. On Windows, use the `.jar` until a Windows
@@ -84,8 +84,11 @@ remembers it. **About** shows the app's version.
 - **Hanja→Hangul** and **Hangul→Roman:** type one name per line and choose **Names** (surnames read and spelled
   correctly: 金 → 김 → Kim) or **Running text**. Characters with more than one reading are listed for review;
   **Auto-resolve ambiguous** picks one instead. For a Hanja you can't read, tap **✍ Write a Hanja by hand**, write it
-  in the box, and tap the right one among the suggestions (each shown with its reading) to add it to the text.
+  in the box, and tap the right one among the suggestions (each shown with its reading) to add it to the text. If
+  it isn't there, tap **More ›** at the end of the suggestions for the next ones.
 - **Korean-Chess:** play against the computer or another person; the game keeps going while you use other menus.
+  **Background** changes the screen's color (for example a darker or warmer one that is easier on the eyes), or
+  pick your own with **Custom…**.
 
 Everything works without the internet; the chosen region and the game history stay on the phone.
 
@@ -173,7 +176,7 @@ In a terminal window, go to the folder and start it **with the word `web`** (use
 | Mac (Terminal) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.50-desktop.jar web` | `java -jar reading-jokbo-1.0.50-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.52-desktop.jar web` | `java -jar reading-jokbo-1.0.52-desktop.jar web` |
 
 Tip: type `java -jar reading` and press **Tab** to complete the file name. Don't double-click the `.jar`: nothing
 visible happens.
