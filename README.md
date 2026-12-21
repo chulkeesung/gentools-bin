@@ -216,7 +216,8 @@ phone.
 1. **Connect your FamilySearch sign-in** (once per browser tab): on the Name-Search screen, drag the
    **족보 도우미 ⇠ FamilySearch** button to your browser's bookmarks bar, sign in at familysearch.org, and click that
    bookmark there. The app reopens showing **✓ Connected**. Or paste your `fssessionid` under **Why a bookmark? /
-   paste the session id instead**. The session stays in that browser tab and goes only to FamilySearch.
+   paste the session id instead**. **Search FamilySearch** stays off until FamilySearch accepts the session and the
+   page shows **✓ Connected**. The session stays in that browser tab and goes only to FamilySearch.
 2. **Enter names:** your name, gender and language (required), and if you like your parents and paternal
    grandparents, in Hangul or Hanja. The language tag picks the FamilySearch site and the script names are searched
    in: `ko` as typed, `ko-Hang` Hangul, `ko-Latn` romanized.
@@ -236,6 +237,7 @@ phone.
 | `Unable to access jarfile` | Wrong folder or name: `cd` to Downloads first; use Tab to complete the name. |
 | `Address already in use` | It is already running in another window (use that one, or stop it), or add `--port 8081`. |
 | The page doesn't open | Is the terminal still showing "running"? Type the address exactly: `http://localhost:8080/` (http, not https). |
+| Name-Search shows **Not connected** | Your FamilySearch session is expired or you aren't signed in: sign in at familysearch.org again, then click the bookmark or paste a fresh `fssessionid`. |
 
 ---
 

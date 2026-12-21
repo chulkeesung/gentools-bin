@@ -220,7 +220,8 @@ FamilySearch의 **Korea, Collection of Genealogies, 1200-2014** (한국 족보 �
 1. **FamilySearch 로그인 연결** (브라우저 탭마다 한 번): Name-Search 화면의 **족보 도우미 ⇠ FamilySearch** 단추를
    브라우저의 북마크 막대로 끌어다 놓고, familysearch.org에 로그인한 다음 그곳에서 그 북마크를 누릅니다. 앱이 다시
    열리며 **✓ Connected** 가 나옵니다. 또는 **Why a bookmark? / paste the session id instead** 를 열어
-   `fssessionid` 를 붙여 넣습니다. 세션은 그 브라우저 탭에만 남고 FamilySearch로만 보내집니다.
+   `fssessionid` 를 붙여 넣습니다. FamilySearch가 세션을 받아들여 **✓ Connected** 가 나올 때까지
+   **Search FamilySearch** 는 눌리지 않습니다. 세션은 그 브라우저 탭에만 남고 FamilySearch로만 보내집니다.
 2. **이름 입력:** 본인의 이름, 성별, 언어(필수)와, 원하면 부모와 친조부모의 이름을 한글이나 한자로 입력합니다.
    언어 태그는 FamilySearch 사이트와 검색할 글자를 정합니다: `ko` 는 입력한 그대로, `ko-Hang` 은 한글, `ko-Latn` 은
    로마자.
@@ -241,6 +242,7 @@ FamilySearch의 **Korea, Collection of Genealogies, 1200-2014** (한국 족보 �
 | `Unable to access jarfile` | 폴더나 파일 이름이 틀렸습니다: 먼저 `cd` 로 다운로드 폴더로 가고, Tab 키로 이름을 완성하세요. |
 | `Address already in use` | 다른 창에서 이미 실행 중입니다 (그 창을 쓰거나 끝내세요). 또는 `--port 8081` 을 붙이세요. |
 | 페이지가 열리지 않음 | 터미널에 아직 "running" 이 보이나요? 주소를 정확히 입력하세요: `http://localhost:8080/` (https가 아니라 http). |
+| Name-Search에 **Not connected** 가 나옴 | FamilySearch 세션이 만료되었거나 로그인하지 않았습니다: familysearch.org에 다시 로그인한 다음 북마크를 누르거나 새 `fssessionid` 를 붙여 넣으세요. |
 
 ---
 
