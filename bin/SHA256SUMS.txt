@@ -1,4 +1,4 @@
-94af580a22a8f24edc4df860b67e8e9628e847924cea48439d8a6b9adaefdc12  reading-jokbo-1.0.45-android.apk
-f19a5c97b5d7e971566670852a76a1db47cb08f336d4d91ad34ae5e7c8d30529  reading-jokbo-1.0.45-desktop.jar
 31c5f4aff7204be4d13119257128c30704c5af172662884881985cce3b4d1741  reading-jokbo-1.0.47-android.apk
 ac7a524c84e3083c3a5ff92861f78e9de0072a5b82acd9ec2c1ebcd6c8e38818  reading-jokbo-1.0.47-desktop.jar
+861a16f0da3843329b93aefdc86ec64d37d4d7a3fb5c69b717ffee45a647381c  reading-jokbo-1.0.48-android.apk
+f712070e43b7806d28c2d836a076b1379a7b6fe7f3ff6734fb695919b9610874  reading-jokbo-1.0.48-desktop.jar

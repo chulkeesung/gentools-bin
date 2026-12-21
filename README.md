@@ -33,9 +33,9 @@ Tap or click a download link - the download starts right away.
 <!-- downloads:start -->
 | | Windows | Android | iPhone | Computer (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.47</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.47-android.apk) | [Open in Safari](https://chulkeesung.github.io/gentools-run/) | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.47-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.48</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.48-android.apk) | [Open in Safari](https://chulkeesung.github.io/gentools-run/) | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.48-desktop.jar) |
 
-Previous versions: [족보읽기 Reading Jokbo 1.0.45 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-android.apk) · [족보읽기 Reading Jokbo 1.0.45 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-desktop.jar)
+Previous versions: [족보읽기 Reading Jokbo 1.0.47 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.47-android.apk) · [족보읽기 Reading Jokbo 1.0.47 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.47-desktop.jar)
 <!-- downloads:end -->
 
 The [`bin`](bin/) folder keeps the current version and the one before it. On Windows, use the `.jar` until a Windows
@@ -173,7 +173,7 @@ In a terminal window, go to the folder and start it **with the word `web`** (use
 | Mac (Terminal) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.47-desktop.jar web` | `java -jar reading-jokbo-1.0.47-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.48-desktop.jar web` | `java -jar reading-jokbo-1.0.48-desktop.jar web` |
 
 Tip: type `java -jar reading` and press **Tab** to complete the file name. Don't double-click the `.jar`: nothing
 visible happens.
