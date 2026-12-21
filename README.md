@@ -17,14 +17,14 @@ Tools for reading Korean genealogies (족보), in one app:
 - **Hangul→Roman** - Hangul to Roman letters (Revised Romanization, customary surname spellings)
 - **Korean-Chess** (장기) - for a break
 
-It needs no account, has no ads and collects no data.
+It has no ads and needs no account. It collects no data, except that Name-Search sends your searches to FamilySearch.
 
-| | Android phone (`.apk`) | Computer (`.jar`) |
-|---|---|---|
-| Runs on | Android 7.0 or later | Mac, Windows or Linux with Java 26 or later |
-| Works offline | yes, everything | yes, except Name-Search |
-| Also has | | **Name-Search** in FamilySearch's Korean genealogy collection (needs the internet and a FamilySearch sign-in) |
-| How it looks | an app with its own icon | a page in your web browser, served by the program on your computer |
+| | Android phone (`.apk`) | iPhone (web page) | Computer (`.jar`) |
+|---|---|---|---|
+| Runs on | Android 7.0 or later | Safari on an iPhone or iPad | Mac, Windows or Linux with Java 26 or later |
+| Works offline | yes, everything | yes, after the first visit | yes, except Name-Search |
+| Also has | | | **Name-Search** in FamilySearch's Korean genealogy collection (needs the internet and a FamilySearch sign-in) |
+| How it looks | an app with its own icon | an icon on the home screen that opens the app full screen | a page in your web browser, served by the program on your computer |
 
 ## Download
 
@@ -33,15 +33,16 @@ Tap or click a download link - the download starts right away.
 <!-- downloads:start -->
 | | Windows | Android | iPhone | Computer (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.45</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-android.apk) | Coming soon | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.45</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-android.apk) | [Open in Safari](https://chulkeesung.github.io/reading-jokbo/) | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-desktop.jar) |
 
 Previous versions: [족보읽기 Reading Jokbo 1.0.44 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.44-android.apk) · [족보읽기 Reading Jokbo 1.0.44 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.44-desktop.jar)
 <!-- downloads:end -->
 
-The [`bin`](bin/) folder keeps the current version and the one before it. A Windows installer (`.exe`) and an iPhone
-version are not available yet.
+The [`bin`](bin/) folder keeps the current version and the one before it. On Windows, use the `.jar` until a Windows
+installer (`.exe`) is ready.
 
 - **Android phone:** see [Android phone: install and use the `.apk`](#android-phone-install-and-use-the-apk)
+- **iPhone:** see [iPhone: use it in Safari](#iphone-use-it-in-safari)
 - **Computer:** see [Computer: install and run the `.jar`](#computer-install-and-run-the-jar)
 
 ### Verifying downloads (optional)
@@ -74,11 +75,19 @@ You can turn **Allow from this source** off again afterwards; it is only needed 
 
 The menu bar at the bottom has **Hanja→Hangul**, **Hangul→Roman**, **CJK-Year-Calculator** (opens first),
 **Korean-Chess** and **About**, then the language (**EN ▾**): choose English or 한국어 for every screen; the app
-remembers it. In the calculator, pick a **Region** (Korea, China or Japan), then choose the
-dynasty, king or era, and reign year from lists, or type them. The sixty-year-cycle name fills in by itself; you can pick
-your own, and a warning shows when it doesn't match the reign year. For the Korean Empire's eras (건양, 광무, 융희)
-the list names their king, and Convert adds the year in his count (광무 3년 = 고종 36년). Everything works without the internet; the
-chosen region and the game history stay on the phone. **About** shows the app's version.
+remembers it. **About** shows the app's version.
+
+- **CJK-Year-Calculator:** pick a **Region** (Korea, China or Japan), then choose the dynasty, king or era, and reign
+  year from lists, or type them. The sixty-year-cycle name fills in by itself; you can pick your own, and a warning
+  shows when it doesn't match the reign year. For the Korean Empire's eras (건양, 광무, 융희) the list names their
+  king, and Convert adds the year in his count (광무 3년 = 고종 36년).
+- **Hanja→Hangul** and **Hangul→Roman:** type one name per line and choose **Names** (surnames read and spelled
+  correctly: 金 → 김 → Kim) or **Running text**. Characters with more than one reading are listed for review;
+  **Auto-resolve ambiguous** picks one instead. For a Hanja you can't read, tap **✍ Write a Hanja by hand**, write it
+  in the box, and tap the right one among the suggestions (each shown with its reading) to add it to the text.
+- **Korean-Chess:** play against the computer or another person; the game keeps going while you use other menus.
+
+Everything works without the internet; the chosen region and the game history stay on the phone.
 
 ### Update to a newer version
 
@@ -100,19 +109,47 @@ Touch and hold the app's icon ▸ **App info** (or ⓘ) ▸ **Uninstall**.
 
 ---
 
+## iPhone: use it in Safari
+
+On an iPhone the app is a web page that works like an app: nothing to download, no App Store.
+
+### Add it to the home screen (once)
+
+1. **On the iPhone**, open **https://chulkeesung.github.io/reading-jokbo/** in **Safari** (or tap **Open in Safari** in the **Download** table).
+2. Tap the Share button (a square with an arrow) ▸ **Add to Home Screen** ▸ **Add**. If you don't see
+   **Add to Home Screen**, scroll down the list.
+3. From now on, open it from its icon, **족보읽기**, on the home screen.
+
+After the first visit it works without the internet.
+
+### Use
+
+As on the Android phone: see [Use](#use). The language, the chosen region and the game history stay on the iPhone.
+
+### Update to a newer version
+
+It updates by itself: when the iPhone is online, opening the app fetches the newer version, and the next time you open
+it, it shows. The version is under **About**.
+
+### Remove
+
+Touch and hold its icon on the home screen and remove it. Its settings and game history are removed with it.
+
+---
+
 ## Computer: install and run the `.jar`
 
 The `.jar` is a Java program. It runs a small server on your computer, and you use it in your web browser.
 
 ### 1. Install Java (once)
 
-It needs **Java 26 or later**. A free one is Temurin, at [adoptium.net](https://adoptium.net/temurin/releases/):
+It needs **Java 26 or later**. A free one is Temurin, at [adoptium.net](https://adoptium.net/temurin/releases/).
+Choose the newest version (27 or higher), not the 25 LTS it may show first:
 
-- **Windows:** choose Windows, x64, **JDK**, the **.msi** file; run it. On the **Custom Setup** page, set
-  **Set JAVA_HOME variable** to "Will be installed on local hard drive" (**Add to PATH** is already on).
+- **Windows:** choose Windows, x64, **JDK**, the **.msi** file; run it and click through (**Add to PATH** is already on).
 - **Mac:** choose macOS, **aarch64** for Apple chips (M1 and later) or **x64** for Intel, **JDK**, the **.pkg**
   file; open it and click through. (With Homebrew: `brew install --cask temurin`.)
-- **Linux:** your distribution's package (e.g. `openjdk-26-jdk`) or Temurin's `.tar.gz`.
+- **Linux:** Temurin's `.tar.gz`, or your distribution's package if it offers version 26 or higher.
 
 Then check it in a **new** terminal window - Windows: Start ▸ **PowerShell**; Mac: ⌘-Space, type **Terminal**,
 Return:
@@ -127,11 +164,7 @@ It must print version **26** or higher.
 
 Click **Download .jar** in the **Download** table above. The download starts right away and lands in your
 **Downloads** folder. If the browser asks whether to keep the file, choose **Keep**. (On the file's own GitHub
-page, click **Raw**.)
-
-To check the download (optional), compare with the line in [`SHA256SUMS.txt`](bin/SHA256SUMS.txt):
-Mac `shasum -a 256 reading-jokbo-<version>-desktop.jar`; Windows PowerShell
-`Get-FileHash reading-jokbo-<version>-desktop.jar` (same digits, in capitals).
+page, click **Raw**.) To check the download, see [Verifying downloads](#verifying-downloads-optional).
 
 ### 3. Start it (each time you use it)
 
@@ -142,10 +175,10 @@ In a terminal window, go to the folder and start it **with the word `web`** (use
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
 | `java -jar reading-jokbo-1.0.45-desktop.jar web` | `java -jar reading-jokbo-1.0.45-desktop.jar web` |
 
-Tip: type `java -jar reading` and press **Tab** to complete the file name. Don't double-click the `.jar`: without
-`web` it waits silently for text typed in a terminal.
+Tip: type `java -jar reading` and press **Tab** to complete the file name. Don't double-click the `.jar`: nothing
+visible happens.
 
-It is running when it prints:
+The program calls itself `GenealogyTool`. It is running when it prints:
 
 ```
 GenealogyTool web app running (v<version>). Open:
@@ -155,14 +188,16 @@ Press Ctrl+C to stop.
 ```
 
 If the computer asks whether Java may accept incoming connections (Mac) or shows a Windows Defender Firewall
-window, choose **Allow** (on Windows: Private networks). It is only needed for phones on your Wi-Fi.
+window, you can choose **Deny**: it is only needed for phones on your Wi-Fi. Choose **Allow** (on Windows: Private
+networks only) just on a network you trust. On public Wi-Fi (a library or café), start it with `--host 127.0.0.1`
+(see step 5), especially before signing in to FamilySearch for Name-Search.
 
 ### 4. Open it
 
 In your web browser, go to **http://localhost:8080/**. The menu bar at the bottom has **Hanja→Hangul**,
-**Hangul→Roman**, **Name-Search**, **CJK-Year-Calculator** and **Korean-Chess**, then the language (**EN ▾**). Name-Search explains on its
-screen how to connect your FamilySearch sign-in. The calculator works as on the phone (see [Use](#use)), and
-the version shows at the bottom of the page.
+**Hangul→Roman**, **Name-Search**, **CJK-Year-Calculator** and **Korean-Chess**, then the language (**EN ▾**). The
+menus work as on the phone (see [Use](#use)); Name-Search is only here (see [Name-Search](#name-search-computer-only)).
+The version shows at the bottom of the page.
 
 A phone or tablet on the same Wi-Fi can use it too: open the other `http://…:8080/` address it printed.
 
@@ -173,12 +208,31 @@ Press **Ctrl+C** in the terminal window (closing the window also stops it). Next
 Options go after `web`: `--port 8081` uses another port (then open http://localhost:8081/); `--host 127.0.0.1`
 keeps it to this computer only.
 
+### Name-Search (computer only)
+
+Finds your family in FamilySearch's **Korea, Collection of Genealogies, 1200-2014**. Do this on the computer, not on a
+phone.
+
+1. **Connect your FamilySearch sign-in** (once per browser tab): on the Name-Search screen, drag the
+   **족보 도우미 ⇠ FamilySearch** button to your browser's bookmarks bar, sign in at familysearch.org, and click that
+   bookmark there. The app reopens showing **✓ Connected**. Or paste your `fssessionid` under **Why a bookmark? /
+   paste the session id instead**. The session stays in that browser tab and goes only to FamilySearch.
+2. **Enter names:** your name, gender and language (required), and if you like your parents and paternal
+   grandparents, in Hangul or Hanja. The language tag picks the FamilySearch site and the script names are searched
+   in: `ko` as typed, `ko-Hang` Hangul, `ko-Latn` romanized.
+3. **Matching:** each name is matched exactly; tick **Loose** beside a name to allow close spellings of that name
+   only. **Jokbo only** (on by default) searches just the Jokbo collection; untick it to search every FamilySearch
+   Genealogies collection.
+4. **Search FamilySearch** runs each search exactly as shown, with its query beside it. Results show names, clan
+   (본관), a link to the scanned Jokbo pages, dates and relatives. If a search finds nothing, the page suggests ways
+   to loosen it (a name Loose, a name left out, all collections) and runs one only when you click it.
+
 ### If something goes wrong
 
 | What you see | What to do |
 |---|---|
 | `java` is not recognized / command not found | Java isn't installed, or the terminal was opened before installing: open a new one. Windows: run the `.msi` again with **Add to PATH**. |
-| `UnsupportedClassVersionError ... class file version 70.0` | Java is older than 26: install Java 26 (step 1). |
+| `UnsupportedClassVersionError ... class file version 70.0` | Java is older than 26: install the newest Java (step 1). |
 | `Unable to access jarfile` | Wrong folder or name: `cd` to Downloads first; use Tab to complete the name. |
 | `Address already in use` | It is already running in another window (use that one, or stop it), or add `--port 8081`. |
 | The page doesn't open | Is the terminal still showing "running"? Type the address exactly: `http://localhost:8080/` (http, not https). |
