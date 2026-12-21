@@ -33,9 +33,9 @@
 <!-- downloads:start -->
 | | Windows | Android | iPhone | 컴퓨터 (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.45</sub> | 준비 중 | [.apk 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-android.apk) | [Safari에서 열기](https://chulkeesung.github.io/reading-jokbo/) | [.jar 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.47</sub> | 준비 중 | [.apk 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.47-android.apk) | [Safari에서 열기](https://chulkeesung.github.io/gentools-run/) | [.jar 다운로드](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.47-desktop.jar) |
 
-이전 버전: [족보읽기 Reading Jokbo 1.0.44 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.44-android.apk) · [족보읽기 Reading Jokbo 1.0.44 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.44-desktop.jar)
+이전 버전: [족보읽기 Reading Jokbo 1.0.45 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-android.apk) · [족보읽기 Reading Jokbo 1.0.45 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-desktop.jar)
 <!-- downloads:end -->
 
 [`bin`](bin/) 폴더에는 현재 버전과 바로 이전 버전이 보관됩니다. Windows 설치 파일(`.exe`)이 나오기 전까지
@@ -119,7 +119,7 @@ iPhone에서는 앱처럼 작동하는 웹 페이지로 씁니다. 내려받을 
 
 ### 홈 화면에 추가 (한 번만)
 
-1. **iPhone에서** **Safari** 로 **https://chulkeesung.github.io/reading-jokbo/** 을 엽니다 (또는 **다운로드** 표에서 **Safari에서 열기** 를 누릅니다).
+1. **iPhone에서** **Safari** 로 **https://chulkeesung.github.io/gentools-run/** 을 엽니다 (또는 **다운로드** 표에서 **Safari에서 열기** 를 누릅니다).
 2. 공유 버튼(화살표가 있는 네모) ▸ **홈 화면에 추가** (Add to Home Screen) ▸ **추가** (Add)를 누릅니다.
    **홈 화면에 추가** 가 보이지 않으면 목록을 아래로 내립니다.
 3. 다음부터는 홈 화면의 **족보읽기** 아이콘으로 엽니다.
@@ -177,7 +177,7 @@ java -version
 | Mac (터미널) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.45-desktop.jar web` | `java -jar reading-jokbo-1.0.45-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.47-desktop.jar web` | `java -jar reading-jokbo-1.0.47-desktop.jar web` |
 
 도움말: `java -jar reading` 까지 입력하고 **Tab** 키를 누르면 파일 이름이 자동으로 완성됩니다. `.jar` 파일을
 더블클릭하지 마세요: 눈에 보이는 일이 아무것도 일어나지 않습니다.

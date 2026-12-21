@@ -33,9 +33,9 @@ Tap or click a download link - the download starts right away.
 <!-- downloads:start -->
 | | Windows | Android | iPhone | Computer (Java) |
 |---|---|---|---|---|
-| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.45</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-android.apk) | [Open in Safari](https://chulkeesung.github.io/reading-jokbo/) | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-desktop.jar) |
+| **[족보읽기 Reading Jokbo](#족보읽기-reading-jokbo)** <br><sub>v1.0.47</sub> | Coming soon | [Download .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.47-android.apk) | [Open in Safari](https://chulkeesung.github.io/gentools-run/) | [Download .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.47-desktop.jar) |
 
-Previous versions: [족보읽기 Reading Jokbo 1.0.44 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.44-android.apk) · [족보읽기 Reading Jokbo 1.0.44 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.44-desktop.jar)
+Previous versions: [족보읽기 Reading Jokbo 1.0.45 .apk](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-android.apk) · [족보읽기 Reading Jokbo 1.0.45 .jar](https://github.com/chulkeesung/gentools-bin/raw/main/bin/reading-jokbo-1.0.45-desktop.jar)
 <!-- downloads:end -->
 
 The [`bin`](bin/) folder keeps the current version and the one before it. On Windows, use the `.jar` until a Windows
@@ -115,7 +115,7 @@ On an iPhone the app is a web page that works like an app: nothing to download, 
 
 ### Add it to the home screen (once)
 
-1. **On the iPhone**, open **https://chulkeesung.github.io/reading-jokbo/** in **Safari** (or tap **Open in Safari** in the **Download** table).
+1. **On the iPhone**, open **https://chulkeesung.github.io/gentools-run/** in **Safari** (or tap **Open in Safari** in the **Download** table).
 2. Tap the Share button (a square with an arrow) ▸ **Add to Home Screen** ▸ **Add**. If you don't see
    **Add to Home Screen**, scroll down the list.
 3. From now on, open it from its icon, **족보읽기**, on the home screen.
@@ -173,7 +173,7 @@ In a terminal window, go to the folder and start it **with the word `web`** (use
 | Mac (Terminal) | Windows (PowerShell) |
 |---|---|
 | `cd ~/Downloads` | `cd $HOME\Downloads` |
-| `java -jar reading-jokbo-1.0.45-desktop.jar web` | `java -jar reading-jokbo-1.0.45-desktop.jar web` |
+| `java -jar reading-jokbo-1.0.47-desktop.jar web` | `java -jar reading-jokbo-1.0.47-desktop.jar web` |
 
 Tip: type `java -jar reading` and press **Tab** to complete the file name. Don't double-click the `.jar`: nothing
 visible happens.
